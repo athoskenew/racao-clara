@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-kit="racao">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calculadora de Ração para Cães e Gatos (g/dia, Duração e Custo) | Ração Clara</title>
+  <meta name="description" content="Calcule quantas gramas de ração dar por dia para cachorro ou gato, quanto tempo dura o saco, o custo mensal e compare o preço por kg entre pacotes.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ferramentasonline.site/racao/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#2B2D30">
+  <meta name="generator" content="Kit Claro 2.0.0">
+  <link rel="icon" href="/racao/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
+  <link rel="stylesheet" href="/kit.css?v=2.0.0">
+  <link rel="stylesheet" href="/racao/app.css?v=2.0.0">
+  <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
+  <script src="/kit.js?v=2.0.0" defer></script>
+  <script src="/racao/visual.js?v=2.0.0" defer></script>
+  <script src="/racao/app.js?v=2.0.0" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Ração Clara",
+    "url": "https://ferramentasonline.site/racao/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "pt-BR",
+    "description": "Calculadora gratuita de quantidade diária de ração para cães e gatos, duração do pacote, custo mensal e comparador de preço por kg.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top no-print"><div class="wrap">
+  <a class="brand" href="/racao/"><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="1.8" fill="currentColor"/><circle cx="16" cy="9" r="1.8" fill="currentColor"/><circle cx="12" cy="7" r="1.8" fill="currentColor"/><path d="M7.5 16c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5c0 1.7-1.5 2.5-4.5 2.5s-4.5-.8-4.5-2.5z" fill="currentColor"/></svg></span><span>Ração Clara</span></a>
+  <nav aria-label="Navegação">
+    <a href="#guias">Guias</a>
+    <a href="https://ferramentasonline.site/">Todas as ferramentas</a>
+  </nav>
+</div></header>
+
+<main id="conteudo" class="wrap">
+  <section class="intro">
+    <h1>Ração Clara</h1>
+    <p class="lead">Calcule quantas gramas de ração dar por dia para cães e gatos, quanto tempo dura o saco e qual pacote compensa mais.</p>
+  </section>
+
+  <section class="bench" aria-label="Calculadora de ração para cães e gatos">
+    <div class="bench-mode">
+      <ct-segmented id="modo-seg" label="Modo de cálculo" value="dose">
+        <option value="dose">Quantidade e duração</option>
+        <option value="comp">Comparar pacotes (R$/kg)</option>
+      </ct-segmented>
+    </div>
+
+    <div class="bench-grid">
+      <div class="bench-in">
+        <div id="panel-dose" class="fields">
+          <ct-select id="r-fase" label="Espécie e fase do pet" value="cao-adulto">
+            <option value="cao-adulto">Cão adulto (manutenção)</option>
+            <option value="cao-filhote">Cão filhote (crescimento)</option>
+            <option value="cao-idoso">Cão idoso ou castrado</option>
+            <option value="gato-adulto">Gato adulto (interno/castrado)</option>
+            <option value="gato-filhote">Gato filhote</option>
+          </ct-select>
+          <div class="row2">
+            <ct-field id="r-peso" label="Peso do pet (kg)" value="12" inputmode="decimal"></ct-field>
+            <ct-select id="r-ref" label="Refeições por dia" value="2">
+              <option value="2">2 refeições/dia</option>
+              <option value="3">3 refeições/dia</option>
+              <option value="1">1 refeição/dia</option>
+            </ct-select>
+          </div>
+          <div class="row2">
+            <ct-field id="r-saco" label="Peso do saco (kg)" value="15" inputmode="decimal"></ct-field>
+            <ct-field id="r-preco" label="Preço do saco (R$)" value="189" inputmode="decimal"></ct-field>
+          </div>
+        </div>
+
+        <div id="panel-comp" class="fields" hidden>
+          <div class="row2">
+            <ct-field id="c-pa" label="Saco A — peso (kg)" value="3" inputmode="decimal"></ct-field>
+            <ct-field id="c-va" label="Saco A — preço (R$)" value="65" inputmode="decimal"></ct-field>
+          </div>
+          <div class="row2">
+            <ct-field id="c-pb" label="Saco B — peso (kg)" value="15" inputmode="decimal"></ct-field>
+            <ct-field id="c-vb" label="Saco B — preço (R$)" value="189" inputmode="decimal"></ct-field>
+          </div>
+          <ct-field id="c-gdia" label="Consumo diário do pet (g/dia)" value="200" inputmode="numeric"></ct-field>
+        </div>
+
+        <div class="actions no-print">
+          <ct-button id="btn-copiar" variant="primary">Copiar resumo</ct-button>
+          <ct-button id="btn-limpar" variant="soft">Restaurar exemplo</ct-button>
+        </div>
+      </div>
+
+      <div class="bench-out" aria-live="polite">
+        <div class="hero-card">
+          <span class="kicker" id="res-kicker">Porção diária estimada (Cão adulto)</span>
+          <strong class="hero-val" id="res-hero">201 g/dia</strong>
+          <p class="hero-sub" id="res-sub"></p>
+        </div>
+
+        <div class="metrics">
+          <div class="metric"><span class="mk" id="m1-k">Duração do saco (15,0 kg)</span><strong class="mv" id="m1-v">75 dias</strong><span class="ms" id="m1-s"></span></div>
+          <div class="metric"><span class="mk" id="m2-k">Custo mensal estimado</span><strong class="mv" id="m2-v">R$ 75,85</strong><span class="ms" id="m2-s"></span></div>
+          <div class="metric"><span class="mk" id="m3-k">Consumo mensal</span><strong class="mv" id="m3-v">6,02 kg/mês</strong><span class="ms" id="m3-s"></span></div>
+          <div class="metric"><span class="mk" id="m4-k">Por refeição (2x/dia)</span><strong class="mv" id="m4-v">100 g</strong><span class="ms" id="m4-s"></span></div>
+        </div>
+
+        <div class="fig-wrap">
+          <svg id="fig" role="img" aria-label="Gráfico de porções diárias e duração do pacote de ração"></svg>
+        </div>
+        <p class="split-note" id="res-note"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="guias" class="guides">
+    <h2>Guias práticos de alimentação pet</h2>
+    <ul class="glist">
+      <li><a href="/racao/quanto-de-racao-dar-para-cachorro-por-peso/"><strong>Quanto de ração dar para cachorro por peso (tabela pronta)</strong><span>Referência diária de 3 kg a 40 kg para filhotes, adultos e cães castrados ou idosos.</span></a></li>
+      <li><a href="/racao/quanto-de-racao-dar-para-gato-por-dia/"><strong>Quanto de ração dar para gato por dia (filhote e adulto)</strong><span>Porções ideais em gramas para gatos castrados de apartamento e como evitar sobrepeso.</span></a></li>
+      <li><a href="/racao/quanto-tempo-dura-um-saco-de-racao-de-15kg/"><strong>Quanto tempo dura um saco de ração de 15 kg?</strong><span>Veja a duração exata por porte do cachorro e como calcular o gasto mensal no orçamento.</span></a></li>
+      <li><a href="/racao/vale-a-pena-comprar-saco-de-racao-grande-conservacao/"><strong>Vale a pena comprar saco de ração grande? (economia vs. validade)</strong><span>Como comparar o preço por kg e conservar ração aberta sem perder crocância nem nutrientes.</span></a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="bottom no-print"><div class="wrap">
+  <div class="links">
+    <a href="https://ferramentasonline.site/porcento/">Porcento</a>
+    <a href="https://ferramentasonline.site/proporcao/">Proporção Clara</a>
+    <a href="https://ferramentasonline.site/churrasco/">Churrasco Claro</a>
+    <a href="https://ferramentasonline.site/energia/">Calculadora de Energia</a>
+    <a href="https://ferramentasonline.site/">Ver todas as ferramentas</a>
+  </div>
+  <div class="fine"><span>Ração Clara — Estimativa informativa client-side. Sem cadastro, sem envio de dados e sem armazenamento local.</span></div>
+</div></footer>
+</body>
+</html>
